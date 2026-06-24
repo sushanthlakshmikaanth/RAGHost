@@ -21,14 +21,7 @@ Built from day one to handle **thousands of users and bots** without breaking a 
 
 ---
 
-## Live Deployments
-
-| Service | URL | Status |
-|---------|-----|--------|
-| **Frontend** | [rag-host.vercel.app](https://rag-host.vercel.app) | Vercel |
-| **Backend API** | [raghost-pcgw.onrender.com](https://raghost-pcgw.onrender.com/health) | Render |
-
-> The backend may take 30–60 seconds to wake from sleep on Render's free tier.
+s
 
 ---
 
