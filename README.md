@@ -511,7 +511,7 @@ MIT — see [LICENSE](LICENSE).
 
 ## Contact
 
-**Sushanth Lakshmikaanth** · [rag-host.vercel.app](https://rag-host.vercel.app)
+**Sushanth Lakshmikaanth** 
 
 ---
 
