@@ -5,7 +5,7 @@
 ### Frontend Deployment
 
 #### Option 1: Vercel (Recommended)
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/pavankumar-vh/RAGHost)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/sushanthlakshmikaanth/RAGHost)
 
 1. Click the button above or go to [Vercel](https://vercel.com)
 2. Import your GitHub repository
@@ -175,7 +175,7 @@ PORT=5001
 ## Support
 
 If you encounter issues during deployment:
-1. Check the [GitHub Issues](https://github.com/pavankumar-vh/RAGHost/issues)
+1. Check the [GitHub Issues](https://github.com/sushanthlakshmikaanth/RAGHost/issues)
 2. Join our community discussions
 3. Read the troubleshooting guide
 

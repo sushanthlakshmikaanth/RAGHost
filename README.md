@@ -13,9 +13,9 @@ Built from day one to handle **thousands of users and bots** without breaking a 
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Production Ready](https://img.shields.io/badge/Production-Ready-brightgreen.svg)](https://rag-host.vercel.app)
 [![Redis](https://img.shields.io/badge/Redis-Upstash-red.svg)](https://upstash.com/)
-[![Built for Scale](https://img.shields.io/badge/Built%20for-Scale-blue.svg)](https://github.com/pavankumar-vh/RAGHost)
+[![Built for Scale](https://img.shields.io/badge/Built%20for-Scale-blue.svg)](https://github.com/sushanthlakshmikaanth/RAGHost)
 
-[Live Demo](https://rag-host.vercel.app) · [Report Bug](https://github.com/pavankumar-vh/RAGHost/issues) · [Request Feature](https://github.com/pavankumar-vh/RAGHost/issues)
+[Live Demo](https://rag-host.vercel.app) · [Report Bug](https://github.com/sushanthlakshmikaanth/RAGHost/issues) · [Request Feature](https://github.com/sushanthlakshmikaanth/RAGHost/issues)
 
 </div>
 
@@ -228,7 +228,7 @@ Redis and Bull queues activate automatically when `REDIS_URL` is set. Without it
 
 ```bash
 # Clone the repository
-git clone https://github.com/pavankumar-vh/RAGHost.git
+git clone https://github.com/sushanthlakshmikaanth/RAGHost.git
 cd RAGHost
 
 # Install backend dependencies
@@ -504,8 +504,8 @@ GET    /api/v1/documents                 # List documents in knowledge base
 
 **Commit types:** `feat` · `fix` · `docs` · `style` · `refactor` · `test` · `chore`
 
-<a href="https://github.com/pavankumar-vh/RAGHost/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=pavankumar-vh/RAGHost" />
+<a href="https://github.com/sushanthlakshmikaanth/RAGHost/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=sushanthlakshmikaanth/RAGHost" />
 </a>
 
 ---
@@ -518,7 +518,7 @@ MIT — see [LICENSE](LICENSE).
 
 ## Contact
 
-**Pavan Kumar VH** · [@pavankumar-vh](https://github.com/pavankumar-vh) · [rag-host.vercel.app](https://rag-host.vercel.app)
+**Sushanth Lakshmikaanth** · [rag-host.vercel.app](https://rag-host.vercel.app)
 
 ---
 
@@ -528,4 +528,4 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-<div align="center">Made with ❤️ by <a href="https://github.com/pavankumar-vh">Pavan Kumar VH</a> &nbsp;·&nbsp; <a href="#raghost">⬆ Back to Top</a></div>
+<div align="center">Made with ❤️ by Sushanth Lakshmikaanth &nbsp;·&nbsp; <a href="#raghost">⬆ Back to Top</a></div>

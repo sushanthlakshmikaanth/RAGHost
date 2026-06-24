@@ -341,7 +341,7 @@ function Navbar() {
 
         <div className="hidden md:flex items-center gap-3">
           <MagneticWrap strength={0.2}>
-            <a href="https://github.com/pavankumar-vh/RAGHost" target="_blank" rel="noopener noreferrer" className="nb-btn nb-btn-sm bg-white text-black"><Github className="w-4 h-4" />GitHub</a>
+            <a href="https://github.com/sushanthlakshmikaanth/RAGHost" target="_blank" rel="noopener noreferrer" className="nb-btn nb-btn-sm bg-white text-black"><Github className="w-4 h-4" />GitHub</a>
           </MagneticWrap>
           <MagneticWrap strength={0.2}>
             <Link to="/auth" className="nb-btn nb-btn-sm bg-nb-yellow text-black">Get Started<ArrowRight className="w-4 h-4" /></Link>
@@ -359,7 +359,7 @@ function Navbar() {
             <div className="px-4 pb-4">
               {links.map(l => <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="block py-3 text-sm font-semibold border-b border-gray-200 last:border-0">{l.label}</a>)}
               <div className="flex flex-col gap-2 mt-4">
-                <a href="https://github.com/pavankumar-vh/RAGHost" target="_blank" rel="noopener noreferrer" className="nb-btn nb-btn-sm bg-white text-black justify-center"><Github className="w-4 h-4" />GitHub</a>
+                <a href="https://github.com/sushanthlakshmikaanth/RAGHost" target="_blank" rel="noopener noreferrer" className="nb-btn nb-btn-sm bg-white text-black justify-center"><Github className="w-4 h-4" />GitHub</a>
                 <Link to="/auth" className="nb-btn nb-btn-sm bg-nb-yellow text-black justify-center" onClick={() => setOpen(false)}>Get Started<ArrowRight className="w-4 h-4" /></Link>
               </div>
             </div>
@@ -976,10 +976,10 @@ function OpenSource() {
             </div>
             <div className="flex flex-wrap gap-3 mt-8">
               <MagneticWrap strength={0.15}>
-                <a href="https://github.com/pavankumar-vh/RAGHost" target="_blank" rel="noopener noreferrer" className="nb-btn nb-btn-lg bg-black text-white"><Github className="w-5 h-5" />View on GitHub</a>
+                <a href="https://github.com/sushanthlakshmikaanth/RAGHost" target="_blank" rel="noopener noreferrer" className="nb-btn nb-btn-lg bg-black text-white"><Github className="w-5 h-5" />View on GitHub</a>
               </MagneticWrap>
               <MagneticWrap strength={0.15}>
-                <a href="https://github.com/pavankumar-vh/RAGHost" target="_blank" rel="noopener noreferrer" className="nb-btn nb-btn-lg bg-white text-black"><Star className="w-5 h-5" />Star</a>
+                <a href="https://github.com/sushanthlakshmikaanth/RAGHost" target="_blank" rel="noopener noreferrer" className="nb-btn nb-btn-lg bg-white text-black"><Star className="w-5 h-5" />Star</a>
               </MagneticWrap>
             </div>
           </Reveal>
@@ -997,7 +997,7 @@ function OpenSource() {
                   <span className="text-[11px] text-white/25 font-mono ml-2">~</span>
                 </div>
                 <div className="p-5 font-mono text-[13px] leading-relaxed space-y-1.5">
-                  <TerminalLine delay={0.2} prompt>git clone https://github.com/pavankumar-vh/RAGHost.git</TerminalLine>
+                  <TerminalLine delay={0.2} prompt>git clone https://github.com/sushanthlakshmikaanth/RAGHost.git</TerminalLine>
                   <TerminalLine delay={0.6} dim indent>Cloning into &apos;RAGHost&apos;... done.</TerminalLine>
                   <TerminalLine delay={1.0} prompt>cd RAGHost && npm install</TerminalLine>
                   <TerminalLine delay={1.4} dim indent>added 573 packages in 12s</TerminalLine>
@@ -1145,7 +1145,7 @@ function CTA() {
                   </Link>
                 </MagneticWrap>
                 <MagneticWrap strength={0.15}>
-                  <a href="https://github.com/pavankumar-vh/RAGHost" target="_blank" rel="noopener noreferrer"
+                  <a href="https://github.com/sushanthlakshmikaanth/RAGHost" target="_blank" rel="noopener noreferrer"
                     className="nb-btn nb-btn-lg bg-transparent text-white border-white/20 hover:border-white/50 hover:bg-white/5 text-base transition-all">
                     <Github className="w-5 h-5" />Source Code
                   </a>
@@ -1201,10 +1201,10 @@ function Footer() {
             <h4 className="font-bold text-[10px] mb-3 uppercase tracking-widest text-nb-muted">Developers</h4>
             <ul className="space-y-2 text-sm">
               {[
-                { l: 'GitHub', h: 'https://github.com/pavankumar-vh/RAGHost' },
-                { l: 'Contributing', h: 'https://github.com/pavankumar-vh/RAGHost/blob/main/CONTRIBUTING.md' },
-                { l: 'Deploy Guide', h: 'https://github.com/pavankumar-vh/RAGHost/blob/main/DEPLOYMENT.md' },
-                { l: 'Issues', h: 'https://github.com/pavankumar-vh/RAGHost/issues' },
+                { l: 'GitHub', h: 'https://github.com/sushanthlakshmikaanth/RAGHost' },
+                { l: 'Contributing', h: 'https://github.com/sushanthlakshmikaanth/RAGHost/blob/main/CONTRIBUTING.md' },
+                { l: 'Deploy Guide', h: 'https://github.com/sushanthlakshmikaanth/RAGHost/blob/main/DEPLOYMENT.md' },
+                { l: 'Issues', h: 'https://github.com/sushanthlakshmikaanth/RAGHost/issues' },
               ].map(x => (
                 <li key={x.l}><a href={x.h} target="_blank" rel="noopener noreferrer" className="text-nb-muted hover:text-black hover:translate-x-0.5 transition-all inline-flex items-center gap-1">{x.l}<ExternalLink className="w-3 h-3 opacity-0 group-hover:opacity-100" /></a></li>
               ))}
@@ -1213,17 +1213,17 @@ function Footer() {
           <div>
             <h4 className="font-bold text-[10px] mb-3 uppercase tracking-widest text-nb-muted">Legal</h4>
             <ul className="space-y-2 text-sm">
-              <li><a href="https://github.com/pavankumar-vh/RAGHost/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" className="text-nb-muted hover:text-black hover:translate-x-0.5 transition-all inline-block">MIT License</a></li>
-              <li><a href="https://github.com/pavankumar-vh/RAGHost/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener noreferrer" className="text-nb-muted hover:text-black hover:translate-x-0.5 transition-all inline-block">Code of Conduct</a></li>
+              <li><a href="https://github.com/sushanthlakshmikaanth/RAGHost/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" className="text-nb-muted hover:text-black hover:translate-x-0.5 transition-all inline-block">MIT License</a></li>
+              <li><a href="https://github.com/sushanthlakshmikaanth/RAGHost/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener noreferrer" className="text-nb-muted hover:text-black hover:translate-x-0.5 transition-all inline-block">Code of Conduct</a></li>
             </ul>
           </div>
         </div>
 
         {/* Bottom bar */}
         <div className="pt-8 border-t border-black/10 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-nb-muted">{new Date().getFullYear()} RAGHost &mdash; <a href="https://github.com/pavankumar-vh" target="_blank" rel="noopener noreferrer" className="font-semibold text-black hover:text-nb-pink transition-colors">pavankumar-vh</a></p>
+          <p className="text-xs text-nb-muted">{new Date().getFullYear()} RAGHost &mdash; <span className="font-semibold text-black">Sushanth Lakshmikaanth</span></p>
           <div className="flex items-center gap-4">
-            <a href="https://github.com/pavankumar-vh/RAGHost" target="_blank" rel="noopener noreferrer" className="text-nb-muted hover:text-black transition-colors hover:scale-110 transform" aria-label="GitHub"><Github className="w-5 h-5" /></a>
+            <a href="https://github.com/sushanthlakshmikaanth/RAGHost" target="_blank" rel="noopener noreferrer" className="text-nb-muted hover:text-black transition-colors hover:scale-110 transform" aria-label="GitHub"><Github className="w-5 h-5" /></a>
           </div>
         </div>
       </div>

@@ -1427,7 +1427,7 @@ const DocumentationView = () => {
               <p className="font-black text-sm">More examples on GitHub</p>
               <p className="text-xs text-white/50 mt-0.5">Full-stack Next.js, Express, and Python Webhook examples</p>
             </div>
-            <a href="https://github.com/pavankumar-vh/RAGHost/tree/main/examples" target="_blank" rel="noopener noreferrer" className="nb-btn bg-nb-yellow text-black border-nb-yellow px-4 py-2 text-xs inline-flex items-center gap-1 flex-shrink-0">View on GitHub <ExternalLink size={12} /></a>
+            <a href="https://github.com/sushanthlakshmikaanth/RAGHost/tree/main/examples" target="_blank" rel="noopener noreferrer" className="nb-btn bg-nb-yellow text-black border-nb-yellow px-4 py-2 text-xs inline-flex items-center gap-1 flex-shrink-0">View on GitHub <ExternalLink size={12} /></a>
           </div>
         </div>
       )}
@@ -1526,7 +1526,7 @@ const DocumentationView = () => {
             <div className="flex flex-wrap gap-3">
               <a href="https://ai.google.dev/docs" target="_blank" rel="noopener noreferrer" className="nb-btn bg-nb-yellow text-black border-nb-yellow px-4 py-2 text-xs inline-flex items-center gap-1.5">Gemini Docs <ExternalLink size={11} /></a>
               <a href="https://docs.pinecone.io/" target="_blank" rel="noopener noreferrer" className="nb-btn bg-nb-blue text-black border-nb-blue px-4 py-2 text-xs inline-flex items-center gap-1.5">Pinecone Docs <ExternalLink size={11} /></a>
-              <a href="https://github.com/pavankumar-vh/RAGHost/issues/new" target="_blank" rel="noopener noreferrer" className="nb-btn bg-white text-black border-white px-4 py-2 text-xs inline-flex items-center gap-1.5">Open GitHub Issue <ExternalLink size={11} /></a>
+              <a href="https://github.com/sushanthlakshmikaanth/RAGHost/issues/new" target="_blank" rel="noopener noreferrer" className="nb-btn bg-white text-black border-white px-4 py-2 text-xs inline-flex items-center gap-1.5">Open GitHub Issue <ExternalLink size={11} /></a>
             </div>
           </div>
         </div>
