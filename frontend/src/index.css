@@ -1,0 +1,448 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── CSS custom property for animated gradient border ─── */
+@property --border-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.animate-border-rotate {
+  --border-angle: 0deg;
+  animation: borderRotate 4s linear infinite;
+}
+
+@keyframes borderRotate {
+  to { --border-angle: 360deg; }
+}
+
+.animate-border-rotate {
+  background: conic-gradient(from var(--border-angle), #FFE500, #FF6B9D, #4D9FFF, #00C853, #FFE500);
+}
+
+/* ─── text shimmer gradient animation ─── */
+.animate-text-shimmer {
+  animation: textShimmer 3s ease-in-out infinite;
+}
+
+/* ─── gradient shift for CTA background ─── */
+.animate-gradient-shift {
+  animation: gradientShift 8s ease-in-out infinite;
+}
+
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes textShimmer {
+  0%, 100% { background-position: 0% center; }
+  50% { background-position: 200% center; }
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: #FFFEF0;
+    color: #0D0D0D;
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #f0efe0;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #000;
+    border-radius: 0;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #333;
+  }
+}
+
+@layer components {
+  /* Neo-brutalism base button */
+  .nb-btn {
+    @apply inline-flex items-center justify-center gap-2 font-bold border-2 border-black shadow-nb transition-all duration-150 cursor-pointer select-none;
+    @apply hover:shadow-nb-hover hover:-translate-y-px hover:-translate-x-px;
+    @apply active:shadow-none active:translate-x-0 active:translate-y-0;
+  }
+
+  .nb-btn-sm {
+    @apply px-3 py-1.5 text-sm rounded;
+  }
+
+  .nb-btn-md {
+    @apply px-5 py-2.5 text-sm rounded;
+  }
+
+  .nb-btn-lg {
+    @apply px-6 py-3 text-base rounded;
+  }
+
+  /* Yellow primary button */
+  .nb-btn-yellow {
+    @apply nb-btn bg-nb-yellow text-black;
+  }
+
+  /* Black primary button */
+  .nb-btn-black {
+    @apply nb-btn bg-black text-white;
+    @apply hover:shadow-nb-hover;
+  }
+
+  /* White outlined button */
+  .nb-btn-white {
+    @apply nb-btn bg-white text-black;
+  }
+
+  /* Pink button */
+  .nb-btn-pink {
+    @apply nb-btn bg-nb-pink text-white;
+    @apply hover:shadow-nb-pink;
+  }
+
+  /* Neo card */
+  .nb-card {
+    @apply bg-white border-2 border-black shadow-nb rounded;
+  }
+
+  /* Neo input */
+  .nb-input {
+    @apply w-full h-11 px-3 py-2.5 bg-white border-2 border-black rounded font-medium text-black placeholder-gray-400;
+    @apply focus:outline-none focus:ring-2 focus:ring-nb-yellow focus:ring-offset-0;
+    @apply transition-shadow duration-150;
+  }
+
+  .nb-input:focus {
+    box-shadow: 3px 3px 0px 0px #FFE500;
+  }
+
+  /* Neo badge */
+  .nb-badge {
+    @apply inline-flex items-center px-2 py-0.5 text-xs font-bold border-2 border-black rounded;
+  }
+
+  /* Animated underline */
+  .nb-link {
+    @apply font-bold underline underline-offset-2 decoration-2 hover:decoration-nb-yellow transition-colors;
+  }
+}
+
+/* Page transition */
+.page-enter {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 250ms ease-out, transform 250ms ease-out;
+}
+
+
+/* Performance Optimizations for 60fps */
+/* NOTE: Do NOT apply transform/perspective to * — it breaks fixed positioning (sidebars, modals, sticky headers). */
+/* Instead, apply GPU hints only on elements that animate. */
+.gpu-accelerated,
+.page-enter,
+.page-enter-active {
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+body {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  background-color: #FFFEF0;
+  color: #0D0D0D;
+  margin: 0;
+  padding: 0;
+  /* Enable GPU acceleration */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Smooth transitions and animations */
+@layer utilities {
+  /* 60fps optimized fadeIn with GPU acceleration */
+  .animate-fadeIn {
+    animation: fadeIn 0.5s ease-in-out;
+    will-change: opacity, transform;
+  }
+
+  .hover\:scale-102:hover {
+    transform: scale(1.02);
+    will-change: transform;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px) translateZ(0);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) translateZ(0);
+    }
+  }
+
+  /* Card entrance animation - GPU accelerated */
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px) scale(0.95) translateZ(0);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1) translateZ(0);
+    }
+  }
+
+  /* Glow pulse animation - optimized */
+  @keyframes glowPulse {
+    0%, 100% {
+      opacity: 0.5;
+      transform: scale(1) translateZ(0);
+    }
+    50% {
+      opacity: 0.8;
+      transform: scale(1.05) translateZ(0);
+    }
+  }
+
+  /* Shimmer effect - GPU accelerated */
+  @keyframes shimmer {
+    0% {
+      background-position: -1000px 0;
+    }
+    100% {
+      background-position: 1000px 0;
+    }
+  }
+
+  /* Slide in from right animation - 60fps optimized */
+  @keyframes slideInRight {
+    from {
+      transform: translate3d(100%, 0, 0);
+      opacity: 0;
+    }
+    to {
+      transform: translate3d(0, 0, 0);
+      opacity: 1;
+    }
+  }
+
+  /* Slide in animation for notifications */
+  @keyframes slideIn {
+    from {
+      transform: translate3d(100%, 0, 0) translateZ(0);
+      opacity: 0;
+    }
+    to {
+      transform: translate3d(0, 0, 0) translateZ(0);
+      opacity: 1;
+    }
+  }
+
+  .animate-slideIn {
+    animation: slideIn 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform, opacity;
+  }
+
+  /* Slide out to right animation - 60fps optimized */
+  @keyframes slideOutRight {
+    from {
+      transform: translate3d(0, 0, 0);
+      opacity: 1;
+    }
+    to {
+      transform: translate3d(100%, 0, 0);
+      opacity: 0;
+    }
+  }
+
+  .animate-slideInRight {
+    animation: slideInRight 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform, opacity;
+  }
+
+  .animate-slideOutRight {
+    animation: slideOutRight 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform, opacity;
+  }
+
+  /* Smooth scrolling with GPU acceleration */
+  * {
+    scroll-behavior: smooth;
+  }
+
+  /* Custom scrollbar - 60fps optimized */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0A0A0A;
+    border-radius: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #333, #222);
+    border-radius: 10px;
+    border: 2px solid #0A0A0A;
+    will-change: background;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(to bottom, #444, #333);
+  }
+
+  /* Custom scrollbar for specific elements */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 3px;
+    will-change: background;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #444;
+  }
+
+  /* 60fps transitions for all interactive elements */
+  button, a, input, textarea, select {
+    transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+                opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+                background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+                color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+                border-color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+                box-shadow 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform;
+  }
+
+  /* Optimized button hover states */
+  button:hover, a:hover {
+    transform: translateZ(0);
+  }
+
+  /* Glass morphism effect - optimized */
+  .glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    will-change: backdrop-filter;
+  }
+
+  /* Gradient text - GPU accelerated */
+  .gradient-text {
+    background: linear-gradient(135deg, #B7BEFE 0%, #FF95DD 50%, #F6FF7F 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: translateZ(0);
+  }
+
+  /* Performance hints for animations */
+  .will-change-transform {
+    will-change: transform;
+  }
+
+  .will-change-opacity {
+    will-change: opacity;
+  }
+
+  .will-change-auto {
+    will-change: auto;
+  }
+
+  /* Optimize for 60fps transitions */
+  .transition-smooth {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+                opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform, opacity;
+  }
+
+  /* Remove will-change after animation completes */
+  .animate-complete {
+    will-change: auto;
+  }
+}
+
+/* ─── Mobile & touch-device improvements ─── */
+@media (max-width: 640px) {
+  .nb-btn {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .nb-input {
+    font-size: 16px; /* Prevents iOS zoom on input focus */
+  }
+
+  /* Prevent horizontal overflow on small screens */
+  .overflow-x-auto {
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Touch-friendly scrollbar on mobile */
+@media (pointer: coarse) {
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+}
+
+/* Landscape mobile fixes */
+@media (max-height: 500px) and (orientation: landscape) {
+  .min-h-screen {
+    min-height: 100dvh;
+  }
+}
+
+/* Safe area insets for notched phones */
+@supports (padding: env(safe-area-inset-bottom)) {
+  .fixed.bottom-4,
+  .fixed.bottom-6 {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}

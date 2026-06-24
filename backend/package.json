@@ -1,0 +1,37 @@
+{
+  "name": "chatbot-hosting-backend",
+  "version": "1.0.0",
+  "description": "Backend for chatbot hosting platform with Firebase Auth and MongoDB",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "start:low-memory": "node --max-old-space-size=400 --optimize-for-size --gc-interval=100 server.js",
+    "dev": "nodemon server.js",
+    "setup": "node scripts/check-setup.js",
+    "generate-key": "node scripts/generate-encryption-key.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bull": "^4.16.5",
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "firebase-admin": "^12.0.0",
+    "helmet": "^7.1.0",
+    "ioredis": "^5.8.1",
+    "mammoth": "^1.11.0",
+    "mongoose": "^8.0.3",
+    "multer": "^2.0.2",
+    "pdf-parse": "^2.1.7",
+    "rate-limit-redis": "^4.2.0",
+    "redis": "^4.7.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
